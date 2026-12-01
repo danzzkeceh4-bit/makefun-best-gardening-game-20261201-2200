@@ -1,8 +1,8 @@
 # 🌻 Kebun Senja
 
-[![Last commit](https://img.shields.io/github/last-commit/danzzkeceh4-bit/makefun-best-gardening-game-20261201-2200)](https://github.com/danzzkeceh4-bit/makefun-best-gardening-game-20261201-2200/commits/main)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Bounty $100](https://img.shields.io/badge/bounty-%24100-brightgreen)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/danzzkeceh4-bit/makefun-best-gardening-game-20261201-2200/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/danzzkeceh4-bit/makefun-best-gardening-game-20261201-2200/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 A cozy 2D top-down gardening game, built for the [make.fun bounty](https://make.fun/bounty/best-gardening-game-20261201-2200) **"Make the best gardening game"** (pool $100).
 
